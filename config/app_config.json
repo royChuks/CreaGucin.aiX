@@ -1,0 +1,25 @@
+{
+  "app": {
+    "name": "CreaGucin.aiX",
+    "version": "0.1",
+    "author": "royChuks"
+  },
+  "ui": {
+    "theme": "Dark",
+    "primary_color": "#6200EE",
+    "secondary_color": "#03DAC6"
+  },
+  "storage": {
+    "database_path": "data/database/creagucin.db",
+    "media_original": "data/media/original/",
+    "media_compressed": "data/media/compressed/",
+    "media_thumbnails": "data/media/thumbnails/",
+    "temp_path": "data/temp/"
+  },
+  "features": {
+    "compression_enabled": true,
+    "pattern_recognition_enabled": true,
+    "ocr_enabled": true,
+    "cloud_sync_enabled": false
+  }
+}

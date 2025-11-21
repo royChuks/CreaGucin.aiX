@@ -1,0 +1,30 @@
+<CaptureScreen>:
+    name: 'capture'
+    
+    MDBoxLayout:
+        orientation: 'vertical'
+        padding: dp(20)
+        spacing: dp(20)
+        
+        MDTopAppBar:
+            title: "Capture Media"
+            left_action_items: [["arrow-left", lambda x: setattr(app.root, 'current', 'home')]]
+            size_hint_y: 0.1
+            
+        MDLabel:
+            text: "Camera/Gallery integration will be implemented here"
+            halign: "center"
+            size_hint_y: 0.7
+            
+        MDBoxLayout:
+            orientation: 'horizontal'
+            spacing: dp(10)
+            size_hint_y: 0.2
+            
+            MDRaisedButton:
+                text: "Take Photo"
+                size_hint_x: 0.5
+                
+            MDRaisedButton:
+                text: "Record Video"
+                size_hint_x: 0.5

@@ -1,0 +1,45 @@
+<SettingsScreen>:
+    name: 'settings'
+    
+    MDBoxLayout:
+        orientation: 'vertical'
+        
+        MDTopAppBar:
+            title: "Settings"
+            left_action_items: [["arrow-left", lambda x: setattr(app.root, 'current', 'home')]]
+            size_hint_y: 0.1
+            
+        MDScrollView:
+            size_hint_y: 0.9
+            
+            MDBoxLayout:
+                orientation: 'vertical'
+                adaptive_height: True
+                padding: dp(20)
+                spacing: dp(20)
+                
+                MDLabel:
+                    text: "Compression Settings"
+                    font_style: "H6"
+                    size_hint_y: None
+                    height: dp(40)
+                    
+                MDSwitch:
+                    size_hint_y: None
+                    height: dp(40)
+                    
+                    MDLabel:
+                        text: "Enable Cloud Sync"
+                        
+                MDLabel:
+                    text: "Privacy Settings"
+                    font_style: "H6"
+                    size_hint_y: None
+                    height: dp(40)
+                    
+                MDSwitch:
+                    size_hint_y: None
+                    height: dp(40)
+                    
+                    MDLabel:
+                        text: "On-Device Processing Only"

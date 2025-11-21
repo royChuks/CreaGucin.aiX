@@ -1,0 +1,25 @@
+<GalleryScreen>:
+    name: 'gallery'
+    
+    MDBoxLayout:
+        orientation: 'vertical'
+        
+        MDTopAppBar:
+            title: "Media Gallery"
+            left_action_items: [["arrow-left", lambda x: setattr(app.root, 'current', 'home')]]
+            size_hint_y: 0.1
+            
+        MDScrollView:
+            size_hint_y: 0.9
+            
+            MDGridLayout:
+                cols: 2
+                adaptive_height: True
+                padding: dp(10)
+                spacing: dp(10)
+                
+                MDLabel:
+                    text: "Gallery items will appear here"
+                    halign: "center"
+                    size_hint_y: None
+                    height: dp(200)

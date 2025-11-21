@@ -1,0 +1,20 @@
+{
+    "ml_settings": {
+        "on_device_processing": true,
+        "cloud_processing": false,
+        "model_path": "src/ai_ml/models/"
+    },
+    "compression": {
+        "image_quality": 85,
+        "video_quality": 75,
+        "max_processing_time": 10
+    },
+    "pattern_recognition": {
+        "confidence_threshold": 0.7,
+        "max_patterns_per_image": 10
+    },
+    "ocr": {
+        "language": "eng",
+        "confidence_threshold": 0.6
+    }
+}

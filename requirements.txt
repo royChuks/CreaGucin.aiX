@@ -1,0 +1,13 @@
+# Desktop/Development Requirements
+kivy==2.1.0
+kivymd==1.1.1
+pillow==9.5.0
+numpy==1.24.3
+opencv-python==4.7.0.72
+pytesseract==0.3.10
+tensorflow==2.13.0
+cryptography==41.0.3
+requests==2.31.0
+
+# For Android builds with Buildozer, see buildozer.spec
+# Buildozer will handle dependencies differently

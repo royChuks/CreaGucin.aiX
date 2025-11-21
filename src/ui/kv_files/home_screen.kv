@@ -1,0 +1,51 @@
+<HomeScreen>:
+    name: 'home'
+    
+    MDBoxLayout:
+        orientation: 'vertical'
+        padding: dp(20)
+        spacing: dp(20)
+        
+        MDLabel:
+            text: "CreaGucin.aiX"
+            font_style: "H4"
+            halign: "center"
+            size_hint_y: 0.2
+            
+        MDBoxLayout:
+            orientation: 'vertical'
+            spacing: dp(15)
+            size_hint_y: 0.6
+            
+            MDRaisedButton:
+                text: "Capture Media"
+                size_hint_x: 0.8
+                pos_hint: {"center_x": 0.5}
+                on_release: app.root.current = 'capture'
+                
+            MDRaisedButton:
+                text: "Gallery"
+                size_hint_x: 0.8
+                pos_hint: {"center_x": 0.5}
+                on_release: app.root.current = 'gallery'
+                
+            MDRaisedButton:
+                text: "Compress Media"
+                size_hint_x: 0.8
+                pos_hint: {"center_x": 0.5}
+                on_release: app.root.current = 'compress'
+                
+            MDRaisedButton:
+                text: "AI Insights"
+                size_hint_x: 0.8
+                pos_hint: {"center_x": 0.5}
+                on_release: app.root.current = 'insights'
+                
+            MDRaisedButton:
+                text: "Settings"
+                size_hint_x: 0.8
+                pos_hint: {"center_x": 0.5}
+                on_release: app.root.current = 'settings'
+        
+        Widget:
+            size_hint_y: 0.2

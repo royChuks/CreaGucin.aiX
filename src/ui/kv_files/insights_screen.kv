@@ -1,0 +1,34 @@
+<InsightsScreen>:
+    name: 'insights'
+    
+    MDBoxLayout:
+        orientation: 'vertical'
+        
+        MDTopAppBar:
+            title: "AI Insights"
+            left_action_items: [["arrow-left", lambda x: setattr(app.root, 'current', 'home')]]
+            size_hint_y: 0.1
+            
+        MDScrollView:
+            size_hint_y: 0.9
+            
+            MDBoxLayout:
+                orientation: 'vertical'
+                adaptive_height: True
+                padding: dp(20)
+                spacing: dp(15)
+                
+                MDCard:
+                    orientation: 'vertical'
+                    size_hint_y: None
+                    height: dp(150)
+                    padding: dp(15)
+                    
+                    MDLabel:
+                        text: "Pattern Recognition Results"
+                        font_style: "H6"
+                        
+                    MDLabel:
+                        text: "AI insights will appear here after analyzing your media"
+                        size_hint_y: None
+                        height: self.texture_size[1]
